@@ -1,0 +1,25 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configuración de IDE
+.vscode/
+.idea/
+
+# Git
+.git
+.gitignore
+
+# Otros ficheros que no hacen falta
+*.log
+*.ipynb
+*.zip
+*.drawio
+*.png
