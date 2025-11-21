@@ -1,12 +1,15 @@
-from tienda_online.models.USUARIO import Cliente, Administrador
-from tienda_online.models.PEDIDO import Pedido
-from tienda_online.models.PRODUCTO import Producto
+from models.USUARIO import Cliente, Administrador
+from models.PRODUCTO import Producto, ProductoElectronico, ProductoRopa
+from models.PEDIDO import Pedido
+
 
 class TiendaService:
     def __init__(self):
-        self.usuarios = {} 
-        self.productos = {}  
-        self.pedidos = []    
+        self.usuarios = {}
+        self.productos = {}
+        self.pedidos = []
+        
+   
         
 #Registrar un usuario (cliente o administrador)
     def registrar_usuario(self, tipo, identificador, nombre, email, direccion=None):

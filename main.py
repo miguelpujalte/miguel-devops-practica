@@ -1,5 +1,7 @@
-from tienda_online.services.TiendaService import TiendaService
-from tienda_online.models.PRODUCTO import Producto, ProductoElectronico, ProductoRopa
+from services.TiendaService import TiendaService
+from models.PRODUCTO import Producto, ProductoElectronico, ProductoRopa
+from models.USUARIO import Usuario
+
 
 def main():
     # Crear la tienda
@@ -50,6 +52,7 @@ def main():
     print("\nStock actualizado de productos:")
     for producto in tienda.listar_productos():
         print(producto)
+
 
 if __name__ == "__main__":
     main()
